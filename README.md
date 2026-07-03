@@ -1,0 +1,1 @@
+# Kanakya product image assets
